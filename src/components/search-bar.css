@@ -1,0 +1,25 @@
+.search-bar-content {
+  display: flex;
+  justify-content: center;
+  column-gap: 1rem;
+  margin-top: 3rem;
+}
+
+.search-input {
+  background-color: gray;
+  color: white;
+  border-radius: 0.2rem;
+  padding: 0.5rem;
+  width: 20%;
+}
+
+.search-input::placeholder {
+  color: white;
+}
+
+.search-button {
+  border-radius: 0.2rem;
+  background-color: red;
+  color: white;
+  padding: 0.5rem;
+}

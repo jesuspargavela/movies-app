@@ -1,0 +1,17 @@
+.heart-icon {
+  margin: 0.5rem;
+  position: absolute;
+}
+
+.heart-icon-selected {
+  color: red;
+}
+
+.heart-icon-not-selected {
+  color: gray;
+}
+
+.heart-icon:hover {
+  cursor: pointer;
+  color: red;
+}

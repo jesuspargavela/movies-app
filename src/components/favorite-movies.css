@@ -1,0 +1,17 @@
+.favorite-movies-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  place-items: center;
+  row-gap: 2rem;
+}
+
+.favorite-movie-poster {
+  height: 14rem;
+  width: 14rem;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
